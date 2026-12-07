@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.flycast\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2026-08-22 00:08+0000\n"
+"PO-Revision-Date: 2026-12-07 11:07+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-flycast/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Sega - Dreamcast/Naomi (Flycast)"
@@ -27,15 +27,15 @@ msgstr "Flycast è un fork di Reicast, un emulatore multipiattaforma per Sega Dr
 
 msgctxt "#30006"
 msgid "Screen Orientation"
-msgstr "Orientamento Schermo"
+msgstr "Orientamento schermo"
 
 msgctxt "#30007"
 msgid "Alpha Sorting"
-msgstr "Ordinamento Alfa"
+msgstr "Ordinamento alfa"
 
 msgctxt "#30008"
 msgid "GD-ROM Fast Loading (inaccurate)"
-msgstr "Caricamento Veloce GD-ROM (inaccurato)"
+msgstr "Caricamento veloce GD-ROM (inaccurato)"
 
 msgctxt "#30009"
 msgid "Mipmapping"
@@ -43,19 +43,19 @@ msgstr "Mipmapping"
 
 msgctxt "#30010"
 msgid "Fog Effects"
-msgstr "Effetti Nebbia"
+msgstr "Effetti nebbia"
 
 msgctxt "#30011"
 msgid "Volume Modifier"
-msgstr "Modificatore del Volume"
+msgstr "Modificatore del volume"
 
 msgctxt "#30013"
 msgid "Widescreen Cheats (Restart Required)"
-msgstr "Trucchi Widescreen (Riavvio Richiesto)"
+msgstr "Trucchi widescreen (riavvio richiesto)"
 
 msgctxt "#30014"
 msgid "Cable Type"
-msgstr "Tipo Di Cavo"
+msgstr "Tipo di cavo"
 
 msgctxt "#30015"
 msgid "Broadcast Standard"
@@ -71,15 +71,15 @@ msgstr "Lingua"
 
 msgctxt "#30021"
 msgid "Analog Stick Deadzone"
-msgstr "Zona morta dello sticl analogico"
+msgstr "Zona morta della levetta analogica"
 
 msgctxt "#30022"
 msgid "Trigger Deadzone"
-msgstr "Zona morta dei trigger"
+msgstr "Zona morta del grilletto"
 
 msgctxt "#30023"
 msgid "Digital Triggers"
-msgstr "Trigger Digitali"
+msgstr "Grilletti digitali"
 
 msgctxt "#30024"
 msgid "Enable DSP"
@@ -87,27 +87,27 @@ msgstr "Abilita DSP"
 
 msgctxt "#30025"
 msgid "Anisotropic Filtering"
-msgstr "Filtro Anisotropico"
+msgstr "Filtro anisotropico"
 
 msgctxt "#30026"
 msgid "PowerVR2 Post-processing Filter"
-msgstr "Filtro Di Post-Elaborazione PowerVR2"
+msgstr "Filtro di post-elaborazione PowerVR2"
 
 msgctxt "#30027"
 msgid "Texture Upscaling (xBRZ)"
-msgstr "Miglioramento Della Texture (xbrz)"
+msgstr "Miglioramento della texture (xBRZ)"
 
 msgctxt "#30028"
 msgid "Texture Upscaling Max. Filtered Size"
-msgstr "Miglioramento Texture Dimensione Massima Filtrata"
+msgstr "Miglioramento texture: dimensione massima filtrata"
 
 msgctxt "#30029"
 msgid "Enable RTT (Render To Texture) Buffer"
-msgstr "Abilita Buffer RTT (Render To Texture)"
+msgstr "Abilita buffer RTT (Render To Texture)"
 
 msgctxt "#30033"
 msgid "Delay Frame Swapping"
-msgstr "Ritardo Scambio fotogrammi"
+msgstr "Ritardo scambio fotogrammi"
 
 msgctxt "#30034"
 msgid "Frame Skipping"
@@ -115,147 +115,147 @@ msgstr "Salto fotogrammi"
 
 msgctxt "#30038"
 msgid "Load Custom Textures"
-msgstr "Carica Texture Personalizzate"
+msgstr "Carica texture personalizzate"
 
 msgctxt "#30039"
 msgid "Dump Textures"
-msgstr "Scarica Texture"
+msgstr "Esporta texture"
 
 msgctxt "#30042"
 msgid "VMU Screen 1 Display"
-msgstr "Visualizzazione Schermo VMU 1"
+msgstr "Schermo VMU 1: visualizzazione"
 
 msgctxt "#30043"
 msgid "VMU Screen 1 Position"
-msgstr "Posizione VMU Schermo 1"
+msgstr "Schermo VMU 1: posizione"
 
 msgctxt "#30044"
 msgid "VMU Screen 1 Size"
-msgstr "Dimensione VMU Schermo 1"
+msgstr "Schermo VMU 1: dimensione"
 
 msgctxt "#30045"
 msgid "VMU Screen 1 Pixel On Color"
-msgstr "Schermo VMU 1 Pixel Su Colore"
+msgstr "Schermo VMU 1: colore pixel acceso"
 
 msgctxt "#30046"
 msgid "VMU Screen 1 Pixel Off Color"
-msgstr "Colore Vmu Schermo 1 Pixel Off"
+msgstr "Schermo VMU 1: colore pixel spento"
 
 msgctxt "#30047"
 msgid "VMU Screen 1 Opacity"
-msgstr "Opacità VMU Screen 1"
+msgstr "Schermo VMU 1: opacità"
 
 msgctxt "#30048"
 msgid "VMU Screen 2 Display"
-msgstr "Visualizzazione Schermo VMU 2"
+msgstr "Schermo VMU 2: visualizzazione"
 
 msgctxt "#30049"
 msgid "VMU Screen 2 Position"
-msgstr "Posizione VMU Schermo 2"
+msgstr "Schermo VMU 2: posizione"
 
 msgctxt "#30050"
 msgid "VMU Screen 2 Size"
-msgstr "Dimensione VMU Schermo 2"
+msgstr "Schermo VMU 2: dimensione"
 
 msgctxt "#30051"
 msgid "VMU Screen 2 Pixel On Color"
-msgstr "Colore VMU Schermo 2 Pixel On"
+msgstr "Schermo VMU 2: colore pixel acceso"
 
 msgctxt "#30052"
 msgid "VMU Screen 2 Pixel Off Color"
-msgstr "Colore VMU Schermo 2 Pixel Off"
+msgstr "Schermo VMU 2: colore pixel spento"
 
 msgctxt "#30053"
 msgid "VMU Screen 2 Opacity"
-msgstr "Opacità VMU Schermo 2"
+msgstr "Schermo VMU 2: opacità"
 
 msgctxt "#30054"
 msgid "VMU Screen 3 Display"
-msgstr "Visualizzazione Schermo 3 VMU"
+msgstr "Schermo VMU 3: visualizzazione"
 
 msgctxt "#30055"
 msgid "VMU Screen 3 Position"
-msgstr "Posizione Schermo 3 VMU"
+msgstr "Schermo VMU 3: posizione"
 
 msgctxt "#30056"
 msgid "VMU Screen 3 Size"
-msgstr "Dimensione Schermo 3 VMU"
+msgstr "Schermo VMU 3: dimensione"
 
 msgctxt "#30057"
 msgid "VMU Screen 3 Pixel On Color"
-msgstr "Colore su Pixel Schermo VMU 3"
+msgstr "Schermo VMU 3: colore pixel acceso"
 
 msgctxt "#30058"
 msgid "VMU Screen 3 Pixel Off Color"
-msgstr "Colore Pixel Off Schermo VMU 3"
+msgstr "Schermo VMU 3: colore pixel spento"
 
 msgctxt "#30059"
 msgid "VMU Screen 3 Opacity"
-msgstr "Opacità Schermo VMU 3"
+msgstr "Schermo VMU 3: opacità"
 
 msgctxt "#30060"
 msgid "VMU Screen 4 Display"
-msgstr "Visualizzazione Schermo VMU 4"
+msgstr "Schermo VMU 4: visualizzazione"
 
 msgctxt "#30061"
 msgid "VMU Screen 4 Position"
-msgstr "Posizione Schermo VMU 4"
+msgstr "Schermo VMU 4: posizione"
 
 msgctxt "#30062"
 msgid "VMU Screen 4 Size"
-msgstr "Dimensione Schermo VMU 4"
+msgstr "Schermo VMU 4: dimensione"
 
 msgctxt "#30063"
 msgid "VMU Screen 4 Pixel On Color"
-msgstr "Colore Pixel On Schermo VMU 4"
+msgstr "Schermo VMU 4: colore pixel acceso"
 
 msgctxt "#30064"
 msgid "VMU Screen 4 Pixel Off Color"
-msgstr "Colore Pixel Off Schermo VMU 4"
+msgstr "Schermo VMU 4: colore pixel spento"
 
 msgctxt "#30065"
 msgid "VMU Screen 4 Opacity"
-msgstr "Opacità Schermo VMU 4"
+msgstr "Schermo VMU 4: opacità"
 
 msgctxt "#30066"
 msgid "Show Light Gun Settings"
-msgstr "Mostra Impostazioni Pistola Ottica"
+msgstr "Mostra impostazioni pistola ottica"
 
 msgctxt "#30067"
 msgid "Gun Crosshair 1 Display"
-msgstr "Mostra mirino della Pistola 1"
+msgstr "Mostra mirino della pistola 1"
 
 msgctxt "#30068"
 msgid "Gun Crosshair 2 Display"
-msgstr "Mostra mirino della Pistola 2"
+msgstr "Mostra mirino della pistola 2"
 
 msgctxt "#30069"
 msgid "Gun Crosshair 3 Display"
-msgstr "Mostra mirino della Pistola 3"
+msgstr "Mostra mirino della pistola 3"
 
 msgctxt "#30070"
 msgid "Gun Crosshair 4 Display"
-msgstr "Mostra mirino della Pistola 4"
+msgstr "Mostra mirino della pistola 4"
 
 msgctxt "#30076"
 msgid "Force use of high-level emulation BIOS."
-msgstr "Forza l'uso di BIOS di emulazione di alto livello."
+msgstr "Forza l'uso del BIOS con emulazione di alto livello (HLE)."
 
 msgctxt "#30077"
 msgid "Per-Strip (fast, least accurate)"
-msgstr "Per-Strip (veloce, meno preciso)"
+msgstr "Per strip (veloce, meno preciso)"
 
 msgctxt "#30078"
 msgid "Per-Triangle (normal)"
-msgstr "Per-Triangolo (normale)"
+msgstr "Per triangolo (normale)"
 
 msgctxt "#30079"
 msgid "Per-Pixel (accurate, but slowest)"
-msgstr "Per-Pixel (preciso, ma più lento)"
+msgstr "Per pixel (preciso, ma più lento)"
 
 msgctxt "#30080"
 msgid "Speeds up GD-ROM loading."
-msgstr "Accelera il caricamento di GD-ROM."
+msgstr "Accelera il caricamento del GD-ROM."
 
 msgctxt "#30083"
 msgid "Enable emulation of the Dreamcast's audio DSP (digital signal processor). Improves the accuracy of generated sound, but increases performance requirements."
@@ -263,19 +263,19 @@ msgstr "Abilita l'emulazione del DSP audio di Dreamcast (processore di segnale d
 
 msgctxt "#30084"
 msgid "Runs the GPU and CPU on different threads. Highly recommended."
-msgstr "Esegue la GPU e la CPU su diversi thread. Altamente raccomandato."
+msgstr "Esegue la GPU e la CPU su thread diversi. Fortemente consigliato."
 
 msgctxt "#30088"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgctxt "#30090"
 msgid "Higher values might be required for higher resolutions to output correctly."
-msgstr "Potrebbero essere necessari valori più alti per ottenere risoluzioni più elevate in uscita correttamente."
+msgstr "Potrebbero essere necessari valori più alti per ottenere un'uscita corretta a risoluzioni più elevate."
 
 msgctxt "#30091"
 msgid "Modify rendering resolution."
-msgstr "Modificare la risoluzione di rendering."
+msgstr "Modifica la risoluzione di rendering."
 
 msgctxt "#30092"
 msgid "Horizontal"
@@ -287,11 +287,11 @@ msgstr "Verticale"
 
 msgctxt "#30094"
 msgid "A Dreamcast GPU feature that is typically used by games to draw object shadows. This should normally be enabled - the performance impact is usually minimal to negligible."
-msgstr "Una funzionalità della GPU Dreamcast che viene tipicamente utilizzata dai giochi per disegnare ombre degli oggetti. Questo dovrebbe normalmente essere abilitato - l'impatto delle prestazioni di solito è minimo o trascurabile."
+msgstr "Una funzione della GPU del Dreamcast usata in genere dai giochi per disegnare le ombre degli oggetti. Normalmente andrebbe abilitata: l'impatto sulle prestazioni è di solito minimo o trascurabile."
 
 msgctxt "#30095"
 msgid "The output signal type. 'TV (Composite)' is the most widely supported."
-msgstr "Il tipo di segnale di uscita. 'TV (Composito)' è il più ampiamente supportato."
+msgstr "Il tipo di segnale di uscita. 'TV (composito)' è il più ampiamente supportato."
 
 msgctxt "#30096"
 msgid "PAL-M (Brazil)"
@@ -299,7 +299,7 @@ msgstr "PAL-M (Brasile)"
 
 msgctxt "#30097"
 msgid "PAL-N (Argentina, Paraguay, Uruguay)"
-msgstr ""
+msgstr "PAL-N (Argentina, Paraguay, Uruguay)"
 
 msgctxt "#30098"
 msgid "PAL (World)"
@@ -311,19 +311,19 @@ msgstr "Normale"
 
 msgctxt "#30103"
 msgid "Post-process the rendered image to simulate effects specific to the PowerVR2 GPU and analog video signals."
-msgstr "Post-elaborare l'immagine renderizzata per simulare effetti specifici alla GPU PowerVR2 e segnali video analogici."
+msgstr "Applica un'elaborazione successiva all'immagine renderizzata per simulare gli effetti specifici della GPU PowerVR2 e dei segnali video analogici."
 
 msgctxt "#30104"
 msgid "Enhance hand-drawn 2D pixel art graphics. Should only be used with 2D pixelated games."
-msgstr "Migliora la grafica grafica grafica a pixel 2D disegnata a mano. Dovrebbe essere usata solo con giochi in pixel 2D."
+msgstr "Migliora la grafica pixel art 2D disegnata a mano. Dovrebbe essere usata solo con giochi 2D in pixel."
 
 msgctxt "#30106"
 msgid "Sets the number of frames to skip between each displayed frame."
-msgstr "Imposta il numero di fotogrammi da saltare tra ogni fotogramma visualizzato."
+msgstr "Imposta il numero di fotogrammi da saltare tra un fotogramma visualizzato e l'altro."
 
 msgctxt "#30107"
 msgid "Input"
-msgstr ""
+msgstr "Input"
 
 msgctxt "#30115"
 msgid "Default ON"
@@ -355,19 +355,19 @@ msgstr "Ciano"
 
 msgctxt "#30122"
 msgid "Cyan Blue"
-msgstr "Blu Ciano"
+msgstr "Blu ciano"
 
 msgctxt "#30123"
 msgid "Light Green"
-msgstr "Verde Chiaro"
+msgstr "Verde chiaro"
 
 msgctxt "#30124"
 msgid "Cyan Green"
-msgstr "Verde Ciano"
+msgstr "Verde ciano"
 
 msgctxt "#30125"
 msgid "Light Cyan"
-msgstr "Ciano Chiaro"
+msgstr "Ciano chiaro"
 
 msgctxt "#30126"
 msgid "Red"
@@ -379,7 +379,7 @@ msgstr "Viola"
 
 msgctxt "#30128"
 msgid "Light Purple"
-msgstr "Viola Chiaro"
+msgstr "Viola chiaro"
 
 msgctxt "#30129"
 msgid "Yellow"
@@ -391,35 +391,35 @@ msgstr "Grigio"
 
 msgctxt "#30131"
 msgid "Light Purple (2)"
-msgstr "Viola Chiaro (2)"
+msgstr "Viola chiaro (2)"
 
 msgctxt "#30132"
 msgid "Light Green (2)"
-msgstr "Verde Chiaro (2)"
+msgstr "Verde chiaro (2)"
 
 msgctxt "#30133"
 msgid "Light Green (3)"
-msgstr "Verde Chiaro (3)"
+msgstr "Verde chiaro (3)"
 
 msgctxt "#30134"
 msgid "Light Cyan (2)"
-msgstr "Ciano Chiaro (2)"
+msgstr "Ciano chiaro (2)"
 
 msgctxt "#30135"
 msgid "Light Red (2)"
-msgstr "Rosso Chiaro (2)"
+msgstr "Rosso chiaro (2)"
 
 msgctxt "#30136"
 msgid "Magenta"
-msgstr ""
+msgstr "Magenta"
 
 msgctxt "#30137"
 msgid "Light Purple (3)"
-msgstr "Viola Chiaro (3)"
+msgstr "Viola chiaro (3)"
 
 msgctxt "#30138"
 msgid "Light Orange"
-msgstr "Arancione Chiaro"
+msgstr "Arancione chiaro"
 
 msgctxt "#30139"
 msgid "Orange"
@@ -427,15 +427,15 @@ msgstr "Arancione"
 
 msgctxt "#30140"
 msgid "Light Purple (4)"
-msgstr "Viola Chiaro (4)"
+msgstr "Viola chiaro (4)"
 
 msgctxt "#30141"
 msgid "Light Yellow"
-msgstr "Giallo Chiaro"
+msgstr "Giallo chiaro"
 
 msgctxt "#30142"
 msgid "Light Yellow (2)"
-msgstr "Giallo Chiaro (2)"
+msgstr "Giallo chiaro (2)"
 
 msgctxt "#30143"
 msgid "White"
@@ -443,11 +443,11 @@ msgstr "Bianco"
 
 msgctxt "#30144"
 msgid "Emulation Hacks"
-msgstr "Hack di Emulazione"
+msgstr "Hack di emulazione"
 
 msgctxt "#30146"
 msgid "Activates cheats that allow certain games to display in widescreen format."
-msgstr "Attiva i trucchi che permettono ad alcuni giochi di visualizzare in formato widescreen."
+msgstr "Attiva i trucchi che permettono ad alcuni giochi di essere visualizzati in formato widescreen."
 
 msgctxt "#30147"
 msgid "System"
@@ -455,7 +455,7 @@ msgstr "Sistema"
 
 msgctxt "#30148"
 msgid "Configure region, language, BIOS and base hardware settings."
-msgstr "Configurare la regione, la lingua, il BIOS e le impostazioni hardware di base."
+msgstr "Configura la regione, la lingua, il BIOS e le impostazioni hardware di base."
 
 msgctxt "#30149"
 msgid "Changes the language used by the BIOS and by any games that contain multiple languages."
@@ -463,43 +463,43 @@ msgstr "Cambia la lingua usata dal BIOS e da qualsiasi gioco che contenga più l
 
 msgctxt "#30150"
 msgid "HLE BIOS (Restart Required)"
-msgstr "HLE BIOS (Riavvio Richiesto)"
+msgstr "HLE BIOS (riavvio richiesto)"
 
 msgctxt "#30151"
 msgid "Allow Arcade Service Buttons"
-msgstr "Consenti I Pulsanti del Servizio Arcade"
+msgstr "Consenti i pulsanti di servizio arcade"
 
 msgctxt "#30152"
 msgid "Enables SERVICE button for arcade games, to enter cabinet settings."
-msgstr "Abilita il pulsante SERVICE per i giochi arcade, per inserire le impostazioni del cabinato."
+msgstr "Abilita il pulsante SERVICE per i giochi arcade, per accedere alle impostazioni del cabinato."
 
 msgctxt "#30153"
 msgid "Set NAOMI Games to Free Play"
-msgstr "Imposta giochi NAOMI a Free Play"
+msgstr "Imposta i giochi NAOMI su Free Play"
 
 msgctxt "#30154"
 msgid "Modify to coin settings of the game to free play."
-msgstr "Modificare le impostazioni del gioco per free play."
+msgstr "Modifica le impostazioni delle monete del gioco per attivare il free play."
 
 msgctxt "#30155"
 msgid "Coin Limit"
-msgstr ""
+msgstr "Limite di monete"
 
 msgctxt "#30156"
 msgid "Disable coin insertion after defined limit."
-msgstr ""
+msgstr "Disabilita l'inserimento di monete dopo il limite definito."
 
 msgctxt "#30157"
 msgid "disabled"
-msgstr ""
+msgstr "disabilitato"
 
 msgctxt "#30158"
 msgid "Broadband Adapter Emulation"
-msgstr "Emulazione Adattatore A banda larga"
+msgstr "Emulazione dell'adattatore a banda larga"
 
 msgctxt "#30159"
 msgid "Emulate the Ethernet broadband adapter instead of the modem. (Restart Required)"
-msgstr "Emulare l'adattatore a banda larga Ethernet invece del modem. (Riavvio Richiesto)"
+msgstr "Emula l'adattatore Ethernet a banda larga al posto del modem. (riavvio richiesto)"
 
 msgctxt "#30160"
 msgid "Enable UPnP"
@@ -515,123 +515,123 @@ msgstr "Usa DCNet"
 
 msgctxt "#30163"
 msgid "Use the DCNet cloud service for Dreamcast Internet access."
-msgstr "Utilizzare il servizio cloud DCNet per l'accesso a Internet Dreamcast."
+msgstr "Usa il servizio cloud DCNet per l'accesso a Internet del Dreamcast."
 
 msgctxt "#30164"
 msgid "Configure resolution, order-independent transparency and visual effect settings."
-msgstr "Configurare la risoluzione, la trasparenza indipendente dall'ordine e le impostazioni degli effetti visivi."
+msgstr "Configura la risoluzione, la trasparenza indipendente dall'ordine e le impostazioni degli effetti visivi."
 
 msgctxt "#30165"
 msgid "Internal Resolution"
-msgstr "Risoluzione Interna"
+msgstr "Risoluzione interna"
 
 msgctxt "#30166"
 msgid "320x240 (Half)"
-msgstr "320x240 (Metà)"
+msgstr "320x240 (metà)"
 
 msgctxt "#30167"
 msgid "640x480 (Native)"
-msgstr "640x480 (Nativo)"
+msgstr "640x480 (nativo)"
 
 msgctxt "#30168"
 msgid "800x600 (x1.25)"
-msgstr ""
+msgstr "800x600 (x1.25)"
 
 msgctxt "#30169"
 msgid "960x720 (x1.5)"
-msgstr ""
+msgstr "960x720 (x1.5)"
 
 msgctxt "#30170"
 msgid "1024x768 (x1.6)"
-msgstr ""
+msgstr "1024x768 (x1.6)"
 
 msgctxt "#30171"
 msgid "1280x960 (x2)"
-msgstr ""
+msgstr "1280x960 (x2)"
 
 msgctxt "#30172"
 msgid "1440x1080 (x2.25)"
-msgstr "1440x1080 (x2,25)"
+msgstr "1440x1080 (x2.25)"
 
 msgctxt "#30173"
 msgid "1600x1200 (x2.5)"
-msgstr "1600x1200 (x2,5)"
+msgstr "1600x1200 (x2.5)"
 
 msgctxt "#30174"
 msgid "1920x1440 (x3)"
-msgstr ""
+msgstr "1920x1440 (x3)"
 
 msgctxt "#30175"
 msgid "2560x1920 (x4)"
-msgstr ""
+msgstr "2560x1920 (x4)"
 
 msgctxt "#30176"
 msgid "2880x2160 (x4.5)"
-msgstr "2880x2160 (x4,5)"
+msgstr "2880x2160 (x4.5)"
 
 msgctxt "#30177"
 msgid "3200x2400 (x5)"
-msgstr ""
+msgstr "3200x2400 (x5)"
 
 msgctxt "#30178"
 msgid "3840x2880 (x6)"
-msgstr ""
+msgstr "3840x2880 (x6)"
 
 msgctxt "#30179"
 msgid "4480x3360 (x7)"
-msgstr ""
+msgstr "4480x3360 (x7)"
 
 msgctxt "#30180"
 msgid "5120x3840 (x8)"
-msgstr ""
+msgstr "5120x3840 (x8)"
 
 msgctxt "#30181"
 msgid "5760x4320 (x9)"
-msgstr ""
+msgstr "5760x4320 (x9)"
 
 msgctxt "#30182"
 msgid "6400x4800 (x10)"
-msgstr ""
+msgstr "6400x4800 (x10)"
 
 msgctxt "#30183"
 msgid "7040x5280 (x11)"
-msgstr ""
+msgstr "7040x5280 (x11)"
 
 msgctxt "#30184"
 msgid "7680x5760 (x12)"
-msgstr ""
+msgstr "7680x5760 (x12)"
 
 msgctxt "#30185"
 msgid "8320x6240 (x13)"
-msgstr ""
+msgstr "8320x6240 (x13)"
 
 msgctxt "#30186"
 msgid "8960x6720 (x14)"
-msgstr ""
+msgstr "8960x6720 (x14)"
 
 msgctxt "#30187"
 msgid "9600x7200 (x15)"
-msgstr ""
+msgstr "9600x7200 (x15)"
 
 msgctxt "#30188"
 msgid "10240x7680 (x16)"
-msgstr ""
+msgstr "10240x7680 (x16)"
 
 msgctxt "#30189"
 msgid "10880x8160 (x17)"
-msgstr ""
+msgstr "10880x8160 (x17)"
 
 msgctxt "#30190"
 msgid "11520x8640 (x18)"
-msgstr ""
+msgstr "11520x8640 (x18)"
 
 msgctxt "#30191"
 msgid "12160x9120 (x19)"
-msgstr ""
+msgstr "12160x9120 (x19)"
 
 msgctxt "#30192"
 msgid "12800x9600 (x20)"
-msgstr ""
+msgstr "12800x9600 (x20)"
 
 msgctxt "#30193"
 msgid "Select how the transparent polygons are sorted."
@@ -639,7 +639,7 @@ msgstr "Seleziona come vengono ordinati i poligoni trasparenti."
 
 msgctxt "#30194"
 msgid "Accumulation Pixel Buffer Size"
-msgstr "Dimensione di accumulo del Buffer Pixel"
+msgstr "Dimensione del buffer pixel di accumulo"
 
 msgctxt "#30195"
 msgid "Maximum Transparent Layers"
@@ -655,27 +655,27 @@ msgstr "Emulazione framebuffer completa"
 
 msgctxt "#30198"
 msgid "Enable full framebuffer emulation in VRAM. This is useful for games that directly read or write the framebuffer in VRAM. When enabled, Internal Resolution is forced to 640x480 and performance may be severely impacted."
-msgstr "Abilita l'emulazione completa del framebuffer in VRAM. Ciò è utile per i giochi che leggono o scrivono direttamente il framebuffer in VRAM. Se abilitata, la risoluzione interna è costretta a 640x480 e le prestazioni possono essere gravemente colpite."
+msgstr "Abilita l'emulazione completa del framebuffer nella VRAM. È utile per i giochi che leggono o scrivono direttamente il framebuffer nella VRAM. Se abilitata, la risoluzione interna viene forzata a 640x480 e le prestazioni possono risentirne gravemente."
 
 msgctxt "#30199"
 msgid "Copy rendered textures back from the GPU to VRAM. This option is normally enabled for games that require it. When enabled, texture rendering upscaling is disabled and performance may be impacted."
-msgstr "Copia le texture renderizzate dalla GPU a VRAM. Questa opzione è normalmente abilitata per i giochi che lo richiedono. Se abilitata, il rendering delle texture è disabilitato e le prestazioni potrebbero essere influenzate."
+msgstr "Copia le texture renderizzate dalla GPU alla VRAM. Questa opzione è normalmente abilitata per i giochi che la richiedono. Se abilitata, il miglioramento del rendering delle texture è disabilitato e le prestazioni potrebbero risentirne."
 
 msgctxt "#30200"
 msgid "When enabled textures will use smaller version of themselves when they appear farther away, it can increase performances and reduce shimmering."
-msgstr "Quando abilitato le texture useranno la versione più piccola di se stesse quando appaiono più lontane, può aumentare le prestazioni e ridurre lo shimmering."
+msgstr "Quando abilitata, le texture useranno una versione più piccola di se stesse quando appaiono più lontane: può aumentare le prestazioni e ridurre lo sfarfallio."
 
 msgctxt "#30201"
 msgid "Enhance the quality of textures on surfaces that are at oblique viewing angles with respect to the camera. Higher values are more demanding on the GPU. Changes to this setting only apply after restarting."
-msgstr "Migliorare la qualità delle texture su superfici che sono ad angoli obliqui rispetto alla fotocamera. Valori più alti sono più impegnativi per la GPU. Le modifiche a questa impostazione si applicano solo dopo il riavvio."
+msgstr "Migliora la qualità delle texture sulle superfici viste con angoli obliqui rispetto alla camera. Valori più alti sono più impegnativi per la GPU. Le modifiche a questa impostazione si applicano solo dopo il riavvio."
 
 msgctxt "#30202"
 msgid "Texture Filtering"
-msgstr "Filtro Texture"
+msgstr "Filtro texture"
 
 msgctxt "#30203"
 msgid "The texture filtering mode to use. This can be used to force a certain texture filtering mode on all textures to get a crisper (or smoother) appearance than Default. Values other than Default may cause various rendering issues. Changes to this setting only apply after restarting."
-msgstr "La modalità di filtraggio delle texture da usare. Questo può essere usato per forzare una certa modalità di filtraggio delle texture su tutte le texture per ottenere un aspetto più nitido (o più liscio) di quello predefinito. Valori diversi da quelli predefiniti possono causare vari problemi di rendering. Le modifiche a questa impostazione si applicano solo dopo il riavvio."
+msgstr "La modalità di filtraggio delle texture da usare. Può servire a forzare una certa modalità su tutte le texture per ottenere un aspetto più nitido (o più morbido) rispetto a 'Predefinito'. Valori diversi da 'Predefinito' possono causare vari problemi di rendering. Le modifiche a questa impostazione si applicano solo dopo il riavvio."
 
 msgctxt "#30204"
 msgid "Default"
@@ -683,55 +683,55 @@ msgstr "Predefinito"
 
 msgctxt "#30205"
 msgid "Force Nearest-Neighbor"
-msgstr "Forza il Vicino più Vicino"
+msgstr "Forza vicino più prossimo"
 
 msgctxt "#30206"
 msgid "Force Linear"
-msgstr "Forza Lineare"
+msgstr "Forza lineare"
 
 msgctxt "#30207"
 msgid "Useful to avoid flashing screens or glitchy videos. Not recommended on slow platforms."
-msgstr "Utile per evitare di lampeggiare schermi o video glitchati. Sconsigliato su piattaforme lente."
+msgstr "Utile per evitare schermate lampeggianti o video con glitch. Sconsigliato sulle piattaforme lente."
 
 msgctxt "#30208"
 msgid "Detect Frame Rate Changes"
-msgstr "Rileva Modifiche Frame Rate"
+msgstr "Rileva modifiche del frame rate"
 
 msgctxt "#30209"
 msgid "Notify frontend when internal frame rate changes (e.g. from 60 fps to 30 fps). Improves frame pacing in games that run at a locked 30 fps or 20 fps, but should be disabled for games with unlocked (unstable) frame rates (e.g. Ecco the Dolphin, Unreal Tournament). Note: Unavailable when 'Auto Skip Frame' is enabled."
-msgstr "Notificare il frontend quando il frame rate interno cambia (ad esempio da 60 fps a 30 fps). Migliora il ritmo dei fotogrammi nei giochi che girano a un bloccato 30 fps o 20 fps, ma dovrebbe essere disabilitato per i giochi con frame rate sbloccati (instabili) (e.. Ecco il delfino, torneo irreale). Nota: non disponibile quando 'Auto Salta Frame' è abilitato."
+msgstr "Notifica al frontend quando il frame rate interno cambia (ad esempio da 60 fps a 30 fps). Migliora la cadenza dei fotogrammi nei giochi che girano a 30 fps o 20 fps bloccati, ma va disabilitata per i giochi con frame rate sbloccato (instabile), come Ecco the Dolphin e Unreal Tournament. Nota: non disponibile quando 'Salto automatico fotogrammi' è abilitato."
 
 msgctxt "#30210"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 msgctxt "#30211"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 msgctxt "#30212"
 msgid "6x"
-msgstr ""
+msgstr "6x"
 
 msgctxt "#30213"
 msgid "Select a maximum size value for a texture to be upscaled, if the texture size is higher than the selected value then it will not be upscaled."
-msgstr "Seleziona un valore di dimensione massima per una texture da aggiornare, se la dimensione della texture è superiore al valore selezionato, allora non verrà modificata."
+msgstr "Seleziona la dimensione massima di una texture per il miglioramento: se la dimensione della texture è superiore al valore selezionato, non verrà migliorata."
 
 msgctxt "#30214"
 msgid "Native Depth Interpolation"
-msgstr "Interpolazione Di Profondità Nativa"
+msgstr "Interpolazione di profondità nativa"
 
 msgctxt "#30215"
 msgid "Helps with texture corruption and depth issues on AMD GPUs. Can also help Intel GPUs in some cases."
-msgstr "Aiuta con la corruzione della texture e problemi di profondità sulle GPU AMD. Può anche aiutare le GPU Intel in alcuni casi."
+msgstr "Aiuta con la corruzione delle texture e i problemi di profondità sulle GPU AMD. In alcuni casi può aiutare anche le GPU Intel."
 
 msgctxt "#30216"
 msgid "Fix Upscale Bleeding Edge"
-msgstr "Correzione Upscale Bleeding Edge"
+msgstr "Correggi bordi sanguinanti nel miglioramento"
 
 msgctxt "#30217"
 msgid "Helps with texture bleeding case when upscaling. Disabling it can help if pixels are warping when upscaling in 2D games (MVC2, CVS, KOF, etc.)"
-msgstr "Aiuta con il caso di sanguinamento della texture durante l'upscaling. Disabilitarlo può aiutare se i pixel sono deformazioni durante l'upscaling in giochi 2D (MVC2, CVS, KOF, ecc.)"
+msgstr "Aiuta nei casi di sbavatura delle texture durante il miglioramento. Disabilitarla può aiutare se i pixel si deformano durante il miglioramento nei giochi 2D (MVC2, CVS, KOF, ecc.)"
 
 msgctxt "#30218"
 msgid "Performance"
@@ -739,19 +739,19 @@ msgstr "Prestazioni"
 
 msgctxt "#30219"
 msgid "Configure threaded rendering and frame skip settings."
-msgstr "Configurare il rendering filettato e le impostazioni del salto di fotogramma."
+msgstr "Configura il rendering multithread e le impostazioni del salto fotogrammi."
 
 msgctxt "#30220"
 msgid "Threaded Rendering"
-msgstr "Rendering Filettato"
+msgstr "Rendering multithread"
 
 msgctxt "#30221"
 msgid "Auto Skip Frame"
-msgstr "Auto Salto Fotogrammi"
+msgstr "Salto automatico fotogrammi"
 
 msgctxt "#30222"
 msgid "Automatically skip frames when the emulator is running slow. Note: This setting only applies when 'Threaded Rendering' is enabled."
-msgstr "Salta automaticamente i fotogrammi quando l'emulatore è lento. Nota: questa impostazione si applica solo quando il Rendering Threaded è abilitato."
+msgstr "Salta automaticamente i fotogrammi quando l'emulatore è lento. Nota: questa impostazione si applica solo quando il rendering multithread è abilitato."
 
 msgctxt "#30223"
 msgid "Maximum"
@@ -759,195 +759,195 @@ msgstr "Massimo"
 
 msgctxt "#30224"
 msgid "Configure widescreen overrides, GD-ROM loading speed and texture replacement settings."
-msgstr "Configura override widescreen, velocità di caricamento GD-ROM e impostazioni di sostituzione texture."
+msgstr "Configura le forzature widescreen, la velocità di caricamento del GD-ROM e le impostazioni di sostituzione delle texture."
 
 msgctxt "#30225"
 msgid "Widescreen Hack"
-msgstr "Hack Widescreen"
+msgstr "Hack widescreen"
 
 msgctxt "#30226"
 msgid "Draw geometry outside of the normal 4:3 aspect ratio. May produce graphical glitches in the revealed areas."
-msgstr "Disegnare la geometria al di fuori del normale rapporto di aspetto 4:3. Può produrre difetti grafici nelle aree rivelate."
+msgstr "Disegna la geometria al di fuori delle normali proporzioni 4:3. Può produrre glitch grafici nelle aree rivelate."
 
 msgctxt "#30227"
 msgid "Dreamcast 32MB RAM Mod"
-msgstr ""
+msgstr "Mod RAM 32MB per Dreamcast"
 
 msgctxt "#30228"
 msgid "Enables 32MB RAM Mod for Dreamcast. May affect compatibility"
-msgstr "Abilita 32MB RAM Mod per Dreamcast. Può influire sulla compatibilità"
+msgstr "Abilita la mod RAM da 32MB per Dreamcast. Può influire sulla compatibilità"
 
 msgctxt "#30229"
 msgid "SH4 CPU under/overclock"
-msgstr "CPU SH4 sotto/overclock"
+msgstr "Underclock/overclock della CPU SH4"
 
 msgctxt "#30230"
 msgid "Change the SH4 main CPU clock from the default 200 MHz. Underclocking may help slow platforms. Overclocking may increase the frame rate for some games. Use with caution."
-msgstr "Cambia l'orologio principale della CPU SH4 da 200 MHz predefinito. Underclocking può aiutare le piattaforme lente. L'overclocking può aumentare il frame rate per alcuni giochi. Usare con cautela."
+msgstr "Cambia il clock della CPU principale SH4 rispetto ai 200 MHz predefiniti. L'underclock può aiutare le piattaforme lente. L'overclock può aumentare il frame rate in alcuni giochi. Usare con cautela."
 
 msgctxt "#30231"
 msgid "100 MHz"
-msgstr ""
+msgstr "100 MHz"
 
 msgctxt "#30232"
 msgid "110 MHz"
-msgstr ""
+msgstr "110 MHz"
 
 msgctxt "#30233"
 msgid "120 MHz"
-msgstr ""
+msgstr "120 MHz"
 
 msgctxt "#30234"
 msgid "130 MHz"
-msgstr ""
+msgstr "130 MHz"
 
 msgctxt "#30235"
 msgid "140 MHz"
-msgstr ""
+msgstr "140 MHz"
 
 msgctxt "#30236"
 msgid "150 MHz"
-msgstr ""
+msgstr "150 MHz"
 
 msgctxt "#30237"
 msgid "160 MHz"
-msgstr ""
+msgstr "160 MHz"
 
 msgctxt "#30238"
 msgid "170 MHz"
-msgstr ""
+msgstr "170 MHz"
 
 msgctxt "#30239"
 msgid "180 MHz"
-msgstr ""
+msgstr "180 MHz"
 
 msgctxt "#30240"
 msgid "190 MHz"
-msgstr ""
+msgstr "190 MHz"
 
 msgctxt "#30241"
 msgid "200 MHz"
-msgstr ""
+msgstr "200 MHz"
 
 msgctxt "#30242"
 msgid "210 MHz"
-msgstr ""
+msgstr "210 MHz"
 
 msgctxt "#30243"
 msgid "220 MHz"
-msgstr ""
+msgstr "220 MHz"
 
 msgctxt "#30244"
 msgid "230 MHz"
-msgstr ""
+msgstr "230 MHz"
 
 msgctxt "#30245"
 msgid "240 MHz"
-msgstr ""
+msgstr "240 MHz"
 
 msgctxt "#30246"
 msgid "250 MHz"
-msgstr ""
+msgstr "250 MHz"
 
 msgctxt "#30247"
 msgid "260 MHz"
-msgstr ""
+msgstr "260 MHz"
 
 msgctxt "#30248"
 msgid "270 MHz"
-msgstr ""
+msgstr "270 MHz"
 
 msgctxt "#30249"
 msgid "280 MHz"
-msgstr ""
+msgstr "280 MHz"
 
 msgctxt "#30250"
 msgid "290 MHz"
-msgstr ""
+msgstr "290 MHz"
 
 msgctxt "#30251"
 msgid "300 MHz"
-msgstr ""
+msgstr "300 MHz"
 
 msgctxt "#30252"
 msgid "310 MHz"
-msgstr ""
+msgstr "310 MHz"
 
 msgctxt "#30253"
 msgid "320 MHz"
-msgstr ""
+msgstr "320 MHz"
 
 msgctxt "#30254"
 msgid "330 MHz"
-msgstr ""
+msgstr "330 MHz"
 
 msgctxt "#30255"
 msgid "340 MHz"
-msgstr ""
+msgstr "340 MHz"
 
 msgctxt "#30256"
 msgid "350 MHz"
-msgstr ""
+msgstr "350 MHz"
 
 msgctxt "#30257"
 msgid "360 MHz"
-msgstr ""
+msgstr "360 MHz"
 
 msgctxt "#30258"
 msgid "370 MHz"
-msgstr ""
+msgstr "370 MHz"
 
 msgctxt "#30259"
 msgid "380 MHz"
-msgstr ""
+msgstr "380 MHz"
 
 msgctxt "#30260"
 msgid "390 MHz"
-msgstr ""
+msgstr "390 MHz"
 
 msgctxt "#30261"
 msgid "400 MHz"
-msgstr ""
+msgstr "400 MHz"
 
 msgctxt "#30262"
 msgid "410 MHz"
-msgstr ""
+msgstr "410 MHz"
 
 msgctxt "#30263"
 msgid "420 MHz"
-msgstr ""
+msgstr "420 MHz"
 
 msgctxt "#30264"
 msgid "430 MHz"
-msgstr ""
+msgstr "430 MHz"
 
 msgctxt "#30265"
 msgid "440 MHz"
-msgstr ""
+msgstr "440 MHz"
 
 msgctxt "#30266"
 msgid "450 MHz"
-msgstr ""
+msgstr "450 MHz"
 
 msgctxt "#30267"
 msgid "460 MHz"
-msgstr ""
+msgstr "460 MHz"
 
 msgctxt "#30268"
 msgid "470 MHz"
-msgstr ""
+msgstr "470 MHz"
 
 msgctxt "#30269"
 msgid "480 MHz"
-msgstr ""
+msgstr "480 MHz"
 
 msgctxt "#30270"
 msgid "490 MHz"
-msgstr ""
+msgstr "490 MHz"
 
 msgctxt "#30271"
 msgid "500 MHz"
-msgstr ""
+msgstr "500 MHz"
 
 msgctxt "#30272"
 msgid "Load custom textures located in the 'system/dc/textures/<game-id>/' folder."
@@ -959,59 +959,59 @@ msgstr "Precarica texture personalizzate"
 
 msgctxt "#30274"
 msgid "Preload custom textures at game start. May improve performance but increases memory usage."
-msgstr "Precarica texture personalizzate all'avvio del gioco. Può migliorare le prestazioni, ma aumenta l'utilizzo della memoria."
+msgstr "Precarica le texture personalizzate all'avvio del gioco. Può migliorare le prestazioni, ma aumenta l'uso di memoria."
 
 msgctxt "#30275"
 msgid "Every time a new texture is used by the game, it will be saved as a .png file in the 'system/dc/texdump/<game-id>/' folder."
-msgstr "Ogni volta che un nuovo texture viene utilizzato dal gioco, verrà salvato come file .png nella cartella 'system/dc/texdump/<game-id>/'."
+msgstr "Ogni volta che il gioco usa una nuova texture, questa viene salvata come file .png nella cartella 'system/dc/texdump/<game-id>/'."
 
 msgctxt "#30276"
 msgid "Dump Replaced Textures"
-msgstr "Scarica Texture sostituite"
+msgstr "Esporta texture sostituite"
 
 msgctxt "#30277"
 msgid "Always dump textures that are already replaced by custom textures."
-msgstr "Scarica sempre le texture che sono già sostituite da texture personalizzate."
+msgstr "Esporta sempre le texture già sostituite da texture personalizzate."
 
 msgctxt "#30278"
 msgid "Configure gamepad and light gun settings."
-msgstr "Configura impostazioni gamepad e pistola ottica."
+msgstr "Configura le impostazioni di gamepad e pistola ottica."
 
 msgctxt "#30279"
 msgid "Select how far you have to push the analog stick before it starts being processed."
-msgstr "Seleziona fino a che punto devi spingere la levetta analogica prima che inizi ad essere elaborata."
+msgstr "Seleziona fino a che punto devi spingere la levetta analogica prima che inizi a essere elaborata."
 
 msgctxt "#30280"
 msgid "Select how much you have to press the trigger before it starts being processed."
-msgstr "Selezionare quanto è necessario premere il tasto prima di iniziare l'elaborazione."
+msgstr "Seleziona quanto devi premere il grilletto prima che inizi a essere elaborato."
 
 msgctxt "#30281"
 msgid "When enabled the triggers will act as regular buttons, meaning they will be processed as either fully pressed or not pressed at all, with no in-between."
-msgstr "Quando abilitato, i tasti agiranno come pulsanti regolari, il che significa che saranno elaborati come o completamente premuto o non premuto affatto, senza alcun in-tra."
+msgstr "Quando abilitata, i grilletti agiranno come normali pulsanti: saranno elaborati come completamente premuti o non premuti, senza stati intermedi."
 
 msgctxt "#30282"
 msgid "Broadcast Digital Outputs"
-msgstr "Uscite di trasmissione digitale"
+msgstr "Trasmetti uscite digitali"
 
 msgctxt "#30283"
 msgid "Broadcast digital outputs and force-feedback state on TCP port 8000. Compatible with the \"-output network\" MAME option."
-msgstr "Trasmissione di uscite digitali e stato di forza-feedback sulla porta TCP 8000. Compatibile con l'opzione MAME \"-output network\"."
+msgstr "Trasmette le uscite digitali e lo stato del force feedback sulla porta TCP 8000. Compatibile con l'opzione MAME \"-output network\"."
 
 msgctxt "#30284"
 msgid "Enable configuration of light gun crosshair display options. NOTE: Quick Menu may need to be toggled for this setting to take effect."
-msgstr "Abilita la configurazione delle opzioni di visualizzazione di una pistola leggera. NOTA: potrebbe essere necessario attivare il menu rapido perché questa impostazione abbia effetto."
+msgstr "Abilita la configurazione delle opzioni di visualizzazione del mirino della pistola ottica. NOTA: potrebbe essere necessario aprire e richiudere il menu rapido perché questa impostazione abbia effetto."
 
 msgctxt "#30285"
 msgid "Gun Crosshair Size Scaling"
-msgstr "Scala Dimensione del Mirino della Lightgun"
+msgstr "Scala dimensione del mirino della pistola"
 
 msgctxt "#30286"
 msgid "Controller Expansion Slots"
-msgstr "Slot Di Espansione Controller"
+msgstr "Slot di espansione controller"
 
 msgctxt "#30287"
 msgid "Select the device (VMU, rumble device) plugged in each controller expansion slot."
-msgstr "Selezionare il dispositivo (VMU, dispositivo rumble) collegato in ogni slot di espansione del regolatore."
+msgstr "Seleziona il dispositivo (VMU, dispositivo di vibrazione) collegato a ogni slot di espansione del controller."
 
 msgctxt "#30288"
 msgid "Device in Expansion Slot A1"
@@ -1019,11 +1019,11 @@ msgstr "Dispositivo nello slot di espansione A1"
 
 msgctxt "#30289"
 msgid "Select the device plugged in the expansion slot A1 (port A slot 1)."
-msgstr "Selezionare il dispositivo collegato allo slot di espansione A1 (porta A slot 1)."
+msgstr "Seleziona il dispositivo collegato allo slot di espansione A1 (porta A slot 1)."
 
 msgctxt "#30290"
 msgid "Vibration Pack"
-msgstr ""
+msgstr "Vibration Pack"
 
 msgctxt "#30291"
 msgid "Device in Expansion Slot A2"
@@ -1031,7 +1031,7 @@ msgstr "Dispositivo nello slot di espansione A2"
 
 msgctxt "#30292"
 msgid "Select the device plugged in the expansion slot A2 (port A slot 2)."
-msgstr "Selezionare il dispositivo collegato allo slot di espansione A2 (porta A slot 2)."
+msgstr "Seleziona il dispositivo collegato allo slot di espansione A2 (porta A slot 2)."
 
 msgctxt "#30293"
 msgid "Device in Expansion Slot B1"
@@ -1039,7 +1039,7 @@ msgstr "Dispositivo nello slot di espansione B1"
 
 msgctxt "#30294"
 msgid "Select the device plugged in the expansion slot B1 (port B slot 1)."
-msgstr "Selezionare il dispositivo collegato allo slot di espansione B1 (porta B slot 1)."
+msgstr "Seleziona il dispositivo collegato allo slot di espansione B1 (porta B slot 1)."
 
 msgctxt "#30295"
 msgid "Device in Expansion Slot B2"
@@ -1047,7 +1047,7 @@ msgstr "Dispositivo nello slot di espansione B2"
 
 msgctxt "#30296"
 msgid "Select the device plugged in the expansion slot B2 (port B slot 2)."
-msgstr "Selezionare il dispositivo collegato allo slot di espansione B2 (porta B slot 2)."
+msgstr "Seleziona il dispositivo collegato allo slot di espansione B2 (porta B slot 2)."
 
 msgctxt "#30297"
 msgid "Device in Expansion Slot C1"
@@ -1055,7 +1055,7 @@ msgstr "Dispositivo nello slot di espansione C1"
 
 msgctxt "#30298"
 msgid "Select the device plugged in the expansion slot C1 (port C slot 1)."
-msgstr "Selezionare il dispositivo collegato allo slot di espansione C1 (porta C slot 1)."
+msgstr "Seleziona il dispositivo collegato allo slot di espansione C1 (porta C slot 1)."
 
 msgctxt "#30299"
 msgid "Device in Expansion Slot C2"
@@ -1063,7 +1063,7 @@ msgstr "Dispositivo nello slot di espansione C2"
 
 msgctxt "#30300"
 msgid "Select the device plugged in the expansion slot C2 (port C slot 2)."
-msgstr "Selezionare il dispositivo collegato allo slot di espansione C2 (porta C slot 2)."
+msgstr "Seleziona il dispositivo collegato allo slot di espansione C2 (porta C slot 2)."
 
 msgctxt "#30301"
 msgid "Device in Expansion Slot D1"
@@ -1071,7 +1071,7 @@ msgstr "Dispositivo nello slot di espansione D1"
 
 msgctxt "#30302"
 msgid "Select the device plugged in the expansion slot D1 (port D slot 1)."
-msgstr "Selezionare il dispositivo collegato allo slot di espansione D1 (porta D slot 1)."
+msgstr "Seleziona il dispositivo collegato allo slot di espansione D1 (porta D slot 1)."
 
 msgctxt "#30303"
 msgid "Device in Expansion Slot D2"
@@ -1079,15 +1079,15 @@ msgstr "Dispositivo nello slot di espansione D2"
 
 msgctxt "#30304"
 msgid "Select the device plugged in the expansion slot D2 (port D slot 2)."
-msgstr "Selezionare il dispositivo collegato allo slot di espansione D2 (porta D slot 2)."
+msgstr "Seleziona il dispositivo collegato allo slot di espansione D2 (porta D slot 2)."
 
 msgctxt "#30305"
 msgid "Visual Memory Unit"
-msgstr "Unità Memoria Visiva"
+msgstr "Visual Memory Unit"
 
 msgctxt "#30306"
 msgid "Configure per-game VMU save files and on-screen VMU visibility settings."
-msgstr "Configura i file VMU per gioco e le impostazioni di visibilità VMU sullo schermo."
+msgstr "Configura i file di salvataggio VMU per gioco e le impostazioni di visibilità della VMU sullo schermo."
 
 msgctxt "#30307"
 msgid ""
@@ -1101,163 +1101,163 @@ msgstr ""
 
 msgctxt "#30309"
 msgid "When enabled, VMU beeps are played."
-msgstr "Se abilitato, vengono riprodotti i segnali acustici VMU."
+msgstr "Quando abilitata, vengono riprodotti i segnali acustici della VMU."
 
 msgctxt "#30310"
 msgid "DreamPotato VMU storage"
-msgstr "Capienza DreamPotato VMU"
+msgstr "Archiviazione VMU DreamPotato"
 
 msgctxt "#30311"
 msgid "Enable storage of VMU data on the connected DreamPotato emulator. When enabled, the local VMU save file is not used."
-msgstr "Abilita l'archiviazione dei dati VMU sull'emulatore DreamPotato connesso. Quando abilitato, il file di salvataggio VMU locale non viene utilizzato."
+msgstr "Abilita l'archiviazione dei dati VMU sull'emulatore DreamPotato connesso. Quando abilitata, il file di salvataggio VMU locale non viene usato."
 
 msgctxt "#30312"
 msgid "Enable configuration of emulated VMU LCD screen visibility, size, position and color. NOTE: Quick Menu may need to be toggled for this setting to take effect."
-msgstr "Abilita la configurazione dello schermo LCD VMU emulato, la dimensione, la posizione e il colore. NOTA: potrebbe essere necessario attivare il menu rapido affinché questa impostazione abbia effetto."
+msgstr "Abilita la configurazione di visibilità, dimensione, posizione e colore dello schermo LCD della VMU emulata. NOTA: potrebbe essere necessario aprire e richiudere il menu rapido perché questa impostazione abbia effetto."
 
 msgctxt "#30313"
 msgid "Japan"
-msgstr ""
+msgstr "Giappone"
 
 msgctxt "#30314"
 msgid "USA"
-msgstr ""
+msgstr "USA"
 
 msgctxt "#30315"
 msgid "Europe"
-msgstr ""
+msgstr "Europa"
 
 msgctxt "#30316"
 msgid "Japanese"
-msgstr ""
+msgstr "Giapponese"
 
 msgctxt "#30317"
 msgid "English"
-msgstr ""
+msgstr "Inglese"
 
 msgctxt "#30318"
 msgid "German"
-msgstr ""
+msgstr "Tedesco"
 
 msgctxt "#30319"
 msgid "French"
-msgstr ""
+msgstr "Francese"
 
 msgctxt "#30320"
 msgid "Spanish"
-msgstr ""
+msgstr "Spagnolo"
 
 msgctxt "#30321"
 msgid "Italian"
-msgstr ""
+msgstr "Italiano"
 
 msgctxt "#30322"
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgctxt "#30323"
 msgid "2"
-msgstr ""
+msgstr "2"
 
 msgctxt "#30324"
 msgid "3"
-msgstr ""
+msgstr "3"
 
 msgctxt "#30325"
 msgid "4"
-msgstr ""
+msgstr "4"
 
 msgctxt "#30326"
 msgid "5"
-msgstr ""
+msgstr "5"
 
 msgctxt "#30327"
 msgid "6"
-msgstr ""
+msgstr "6"
 
 msgctxt "#30328"
 msgid "7"
-msgstr ""
+msgstr "7"
 
 msgctxt "#30329"
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgctxt "#30330"
 msgid "9"
-msgstr ""
+msgstr "9"
 
 msgctxt "#30331"
 msgid "10"
-msgstr ""
+msgstr "10"
 
 msgctxt "#30332"
 msgid "11"
-msgstr ""
+msgstr "11"
 
 msgctxt "#30333"
 msgid "12"
-msgstr ""
+msgstr "12"
 
 msgctxt "#30334"
 msgid "13"
-msgstr ""
+msgstr "13"
 
 msgctxt "#30335"
 msgid "14"
-msgstr ""
+msgstr "14"
 
 msgctxt "#30336"
 msgid "15"
-msgstr ""
+msgstr "15"
 
 msgctxt "#30337"
 msgid "16"
-msgstr ""
+msgstr "16"
 
 msgctxt "#30338"
 msgid "17"
-msgstr ""
+msgstr "17"
 
 msgctxt "#30339"
 msgid "18"
-msgstr ""
+msgstr "18"
 
 msgctxt "#30340"
 msgid "19"
-msgstr ""
+msgstr "19"
 
 msgctxt "#30341"
 msgid "20"
-msgstr ""
+msgstr "20"
 
 msgctxt "#30342"
 msgid "NTSC"
-msgstr ""
+msgstr "NTSC"
 
 msgctxt "#30343"
 msgid "VMU"
-msgstr ""
+msgstr "VMU"
 
 msgctxt "#30344"
 msgid "DreamPotato"
-msgstr ""
+msgstr "DreamPotato"
 
 msgctxt "#30345"
 msgid "VMU A1"
-msgstr ""
+msgstr "VMU A1"
 
 msgctxt "#30346"
 msgid "All VMUs"
-msgstr ""
+msgstr "Tutti i VMU"
 
 msgctxt "#30347"
 msgid "Discard Video and Animated Textures"
-msgstr ""
+msgstr "Scarta video e texture animate"
 
 msgctxt "#30348"
 msgid "Skip dumping video (YUV) and already updated textures."
-msgstr ""
+msgstr "Salta l'esportazione di video (YUV) e di texture già aggiornate."
 
 msgctxt "#30349"
 msgid "Per-Game VMUs"
@@ -1269,7 +1269,7 @@ msgstr "Suoni VMU"
 
 msgctxt "#30351"
 msgid "Show VMU Display Settings"
-msgstr "Mostra Impostazioni Di Visualizzazione VMU"
+msgstr "Mostra impostazioni di visualizzazione VMU"
 
 #~ msgctxt "#30001"
 #~ msgid "Boot to BIOS (Restart Required)"

@@ -423,7 +423,7 @@
 			<group id="1">
 				<setting id="reicast_threaded_rendering" type="string" label="30220" help="30084">
 					<level>0</level>
-					<default>enabled</default>
+					<default>disabled</default>
 					<constraints>
 						<options>
 							<option label="13106">disabled</option>

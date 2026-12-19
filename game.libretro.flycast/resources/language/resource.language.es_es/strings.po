@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.flycast\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2026-12-18 18:03+0000\n"
+"PO-Revision-Date: 2026-12-19 10:04+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-flycast/es_es/>\n"
 "Language: es_es\n"
@@ -51,7 +51,7 @@ msgstr "Modificador de Volumen"
 
 msgctxt "#30013"
 msgid "Widescreen Cheats (Restart Required)"
-msgstr "Trucos de Pantalla Panorámica (Requiere Reinicio)"
+msgstr "Trucos de Pantalla Panorámica (Requiere Reiniciar)"
 
 msgctxt "#30014"
 msgid "Cable Type"
@@ -331,7 +331,7 @@ msgstr "Por defecto ENCENDIDO"
 
 msgctxt "#30116"
 msgid "Default OFF"
-msgstr "Por defecto APAGADO"
+msgstr "Por Defecto APAGADO"
 
 msgctxt "#30117"
 msgid "Black"
@@ -463,7 +463,7 @@ msgstr "Cambia el idioma que utilizará la BIOS y cualquier juego que contenga v
 
 msgctxt "#30150"
 msgid "HLE BIOS (Restart Required)"
-msgstr "BIOS HLE (Requiere Reinicio)"
+msgstr "BIOS HLE (Requiere Reiniciar)"
 
 msgctxt "#30151"
 msgid "Allow Arcade Service Buttons"
@@ -499,7 +499,7 @@ msgstr "Emulación del Broadband Adapter"
 
 msgctxt "#30159"
 msgid "Emulate the Ethernet broadband adapter instead of the modem. (Restart Required)"
-msgstr "Emula el adaptador de banda ancha Ethernet en lugar del módem. (Requiere Reinicio)"
+msgstr "Emula el adaptador de banda ancha Ethernet en lugar del módem. (Requiere Reiniciar)"
 
 msgctxt "#30160"
 msgid "Enable UPnP"

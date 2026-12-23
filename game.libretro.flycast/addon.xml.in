@@ -24,6 +24,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Sega - Dreamcast/Naomi (Flycast)</summary>
 		<summary lang="cs_CZ">Sega - Dreamcast/NAOMI (Flycast)</summary>
 		<summary lang="da_DK">Sega - Dreamcast/Naomi (Flycast)</summary>
 		<summary lang="en_GB">Sega - Dreamcast/Naomi (Flycast)</summary>
@@ -33,6 +34,7 @@
 		<summary lang="ru_RU">Sega — Dreamcast/Naomi (Flycast)</summary>
 		<summary lang="sv_SE">Sega - Dreamcast/Naomi (Flycast)</summary>
 		<summary lang="zh_CN">世嘉 - Dreamcast/Naomi (Flycast)</summary>
+		<description lang="ca_ES">Flycast és una bifurcació de Reicast, un emulador multiplataforma de la Sega Dreamcast.</description>
 		<description lang="cs_CZ">Flycast je odvozená verze Reicastu, multiplatformního emulátoru Sega Dreamcast.</description>
 		<description lang="da_DK">Flycast er en fork af Reicast, en Sega Dreamcast-emulator til adskillige platforme.</description>
 		<description lang="de_DE">Flycast ist ein Ableger von Reicast, einem Multiplattform-Emulator für Sega Dreamcast.</description>

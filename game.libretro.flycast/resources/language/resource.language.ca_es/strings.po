@@ -7,23 +7,23 @@ msgstr ""
 "Project-Id-Version: game.libretro.flycast\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2024-12-27 21:58+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-23 10:49+0000\n"
+"Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-flycast/ca_es/>\n"
 "Language: ca_es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Sega - Dreamcast/Naomi (Flycast)"
-msgstr ""
+msgstr "Sega - Dreamcast/Naomi (Flycast)"
 
 msgctxt "Addon Description"
 msgid "Flycast is a fork of Reicast, a multi-platform Sega Dreamcast emulator."
-msgstr ""
+msgstr "Flycast és una bifurcació de Reicast, un emulador multiplataforma de la Sega Dreamcast."
 
 msgctxt "#30006"
 msgid "Screen Orientation"
@@ -39,7 +39,7 @@ msgstr "Lectura ràpida de GD-ROM (poc acurat)"
 
 msgctxt "#30009"
 msgid "Mipmapping"
-msgstr ""
+msgstr "Mipmapping"
 
 msgctxt "#30010"
 msgid "Fog Effects"
@@ -247,7 +247,7 @@ msgstr "Per bandes (ràpid però menys acurat)"
 
 msgctxt "#30078"
 msgid "Per-Triangle (normal)"
-msgstr ""
+msgstr "Per triangle (normal)"
 
 msgctxt "#30079"
 msgid "Per-Pixel (accurate, but slowest)"
@@ -283,7 +283,7 @@ msgstr "Horitzontal"
 
 msgctxt "#30093"
 msgid "Vertical"
-msgstr ""
+msgstr "Vertical"
 
 msgctxt "#30094"
 msgid "A Dreamcast GPU feature that is typically used by games to draw object shadows. This should normally be enabled - the performance impact is usually minimal to negligible."
@@ -299,7 +299,7 @@ msgstr "PAL-M (Brasil)"
 
 msgctxt "#30097"
 msgid "PAL-N (Argentina, Paraguay, Uruguay)"
-msgstr ""
+msgstr "PAL-N (Argentina, Paraguai, Uruguai)"
 
 msgctxt "#30098"
 msgid "PAL (World)"
@@ -307,7 +307,7 @@ msgstr "Pal (Mundial)"
 
 msgctxt "#30101"
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 msgctxt "#30103"
 msgid "Post-process the rendered image to simulate effects specific to the PowerVR2 GPU and analog video signals."
@@ -411,7 +411,7 @@ msgstr "Vermell clar (2)"
 
 msgctxt "#30136"
 msgid "Magenta"
-msgstr ""
+msgstr "Magenta"
 
 msgctxt "#30137"
 msgid "Light Purple (3)"
@@ -491,7 +491,7 @@ msgstr "Desactiva l'inserció de monedes després del límit definit."
 
 msgctxt "#30157"
 msgid "disabled"
-msgstr ""
+msgstr "desactivat"
 
 msgctxt "#30158"
 msgid "Broadband Adapter Emulation"
@@ -547,7 +547,7 @@ msgstr "1024x768 (x1,6)"
 
 msgctxt "#30171"
 msgid "1280x960 (x2)"
-msgstr ""
+msgstr "1280x960 (x2)"
 
 msgctxt "#30172"
 msgid "1440x1080 (x2.25)"
@@ -579,59 +579,59 @@ msgstr "3840 × 2880 (600 %)"
 
 msgctxt "#30179"
 msgid "4480x3360 (x7)"
-msgstr ""
+msgstr "4480x3360 (x7)"
 
 msgctxt "#30180"
 msgid "5120x3840 (x8)"
-msgstr ""
+msgstr "5120x3840 (x8)"
 
 msgctxt "#30181"
 msgid "5760x4320 (x9)"
-msgstr ""
+msgstr "5760x4320 (x9)"
 
 msgctxt "#30182"
 msgid "6400x4800 (x10)"
-msgstr ""
+msgstr "6400x4800 (x10)"
 
 msgctxt "#30183"
 msgid "7040x5280 (x11)"
-msgstr ""
+msgstr "7040x5280 (x11)"
 
 msgctxt "#30184"
 msgid "7680x5760 (x12)"
-msgstr ""
+msgstr "7680x5760 (x12)"
 
 msgctxt "#30185"
 msgid "8320x6240 (x13)"
-msgstr ""
+msgstr "8320x6240 (x13)"
 
 msgctxt "#30186"
 msgid "8960x6720 (x14)"
-msgstr ""
+msgstr "8960x6720 (x14)"
 
 msgctxt "#30187"
 msgid "9600x7200 (x15)"
-msgstr ""
+msgstr "9600x7200 (x15)"
 
 msgctxt "#30188"
 msgid "10240x7680 (x16)"
-msgstr ""
+msgstr "10240x7680 (x16)"
 
 msgctxt "#30189"
 msgid "10880x8160 (x17)"
-msgstr ""
+msgstr "10880x8160 (x17)"
 
 msgctxt "#30190"
 msgid "11520x8640 (x18)"
-msgstr ""
+msgstr "11520x8640 (x18)"
 
 msgctxt "#30191"
 msgid "12160x9120 (x19)"
-msgstr ""
+msgstr "12160x9120 (x19)"
 
 msgctxt "#30192"
 msgid "12800x9600 (x20)"
-msgstr ""
+msgstr "12800x9600 (x20)"
 
 msgctxt "#30193"
 msgid "Select how the transparent polygons are sorted."
@@ -703,15 +703,15 @@ msgstr "Informa al front-end si canvia la freqüència d'actualització interna.
 
 msgctxt "#30210"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 msgctxt "#30211"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 msgctxt "#30212"
 msgid "6x"
-msgstr ""
+msgstr "6x"
 
 msgctxt "#30213"
 msgid "Select a maximum size value for a texture to be upscaled, if the texture size is higher than the selected value then it will not be upscaled."
@@ -771,7 +771,7 @@ msgstr "Dibuixa geometries més enllà de la relació d'aspecte 4:3. Pot produir
 
 msgctxt "#30227"
 msgid "Dreamcast 32MB RAM Mod"
-msgstr ""
+msgstr "Modificació de 32 MB de RAM per a la Dreamcast"
 
 msgctxt "#30228"
 msgid "Enables 32MB RAM Mod for Dreamcast. May affect compatibility"
@@ -779,7 +779,7 @@ msgstr "Activa la modificació de 32 MB de RAM per Dreamcast. Pot afectar la com
 
 msgctxt "#30229"
 msgid "SH4 CPU under/overclock"
-msgstr ""
+msgstr "Augment/reducció de freqüència de la CPU SH4"
 
 msgctxt "#30230"
 msgid "Change the SH4 main CPU clock from the default 200 MHz. Underclocking may help slow platforms. Overclocking may increase the frame rate for some games. Use with caution."
@@ -787,167 +787,167 @@ msgstr "Canvia la velocitat del rellotge del processador principal SH4 dels 200 
 
 msgctxt "#30231"
 msgid "100 MHz"
-msgstr ""
+msgstr "100 MHz"
 
 msgctxt "#30232"
 msgid "110 MHz"
-msgstr ""
+msgstr "110 MHz"
 
 msgctxt "#30233"
 msgid "120 MHz"
-msgstr ""
+msgstr "120 MHz"
 
 msgctxt "#30234"
 msgid "130 MHz"
-msgstr ""
+msgstr "130 MHz"
 
 msgctxt "#30235"
 msgid "140 MHz"
-msgstr ""
+msgstr "140 MHz"
 
 msgctxt "#30236"
 msgid "150 MHz"
-msgstr ""
+msgstr "150 MHz"
 
 msgctxt "#30237"
 msgid "160 MHz"
-msgstr ""
+msgstr "160 MHz"
 
 msgctxt "#30238"
 msgid "170 MHz"
-msgstr ""
+msgstr "170 MHz"
 
 msgctxt "#30239"
 msgid "180 MHz"
-msgstr ""
+msgstr "180 MHz"
 
 msgctxt "#30240"
 msgid "190 MHz"
-msgstr ""
+msgstr "190 MHz"
 
 msgctxt "#30241"
 msgid "200 MHz"
-msgstr ""
+msgstr "200 MHz"
 
 msgctxt "#30242"
 msgid "210 MHz"
-msgstr ""
+msgstr "210 MHz"
 
 msgctxt "#30243"
 msgid "220 MHz"
-msgstr ""
+msgstr "220 MHz"
 
 msgctxt "#30244"
 msgid "230 MHz"
-msgstr ""
+msgstr "230 MHz"
 
 msgctxt "#30245"
 msgid "240 MHz"
-msgstr ""
+msgstr "240 MHz"
 
 msgctxt "#30246"
 msgid "250 MHz"
-msgstr ""
+msgstr "250 MHz"
 
 msgctxt "#30247"
 msgid "260 MHz"
-msgstr ""
+msgstr "260 MHz"
 
 msgctxt "#30248"
 msgid "270 MHz"
-msgstr ""
+msgstr "270 MHz"
 
 msgctxt "#30249"
 msgid "280 MHz"
-msgstr ""
+msgstr "280 MHz"
 
 msgctxt "#30250"
 msgid "290 MHz"
-msgstr ""
+msgstr "290 MHz"
 
 msgctxt "#30251"
 msgid "300 MHz"
-msgstr ""
+msgstr "300 MHz"
 
 msgctxt "#30252"
 msgid "310 MHz"
-msgstr ""
+msgstr "310 MHz"
 
 msgctxt "#30253"
 msgid "320 MHz"
-msgstr ""
+msgstr "320 MHz"
 
 msgctxt "#30254"
 msgid "330 MHz"
-msgstr ""
+msgstr "330 MHz"
 
 msgctxt "#30255"
 msgid "340 MHz"
-msgstr ""
+msgstr "340 MHz"
 
 msgctxt "#30256"
 msgid "350 MHz"
-msgstr ""
+msgstr "350 MHz"
 
 msgctxt "#30257"
 msgid "360 MHz"
-msgstr ""
+msgstr "360 MHz"
 
 msgctxt "#30258"
 msgid "370 MHz"
-msgstr ""
+msgstr "370 MHz"
 
 msgctxt "#30259"
 msgid "380 MHz"
-msgstr ""
+msgstr "380 MHz"
 
 msgctxt "#30260"
 msgid "390 MHz"
-msgstr ""
+msgstr "390 MHz"
 
 msgctxt "#30261"
 msgid "400 MHz"
-msgstr ""
+msgstr "400 MHz"
 
 msgctxt "#30262"
 msgid "410 MHz"
-msgstr ""
+msgstr "410 MHz"
 
 msgctxt "#30263"
 msgid "420 MHz"
-msgstr ""
+msgstr "420 MHz"
 
 msgctxt "#30264"
 msgid "430 MHz"
-msgstr ""
+msgstr "430 MHz"
 
 msgctxt "#30265"
 msgid "440 MHz"
-msgstr ""
+msgstr "440 MHz"
 
 msgctxt "#30266"
 msgid "450 MHz"
-msgstr ""
+msgstr "450 MHz"
 
 msgctxt "#30267"
 msgid "460 MHz"
-msgstr ""
+msgstr "460 MHz"
 
 msgctxt "#30268"
 msgid "470 MHz"
-msgstr ""
+msgstr "470 MHz"
 
 msgctxt "#30269"
 msgid "480 MHz"
-msgstr ""
+msgstr "480 MHz"
 
 msgctxt "#30270"
 msgid "490 MHz"
-msgstr ""
+msgstr "490 MHz"
 
 msgctxt "#30271"
 msgid "500 MHz"
-msgstr ""
+msgstr "500 MHz"
 
 msgctxt "#30272"
 msgid "Load custom textures located in the 'system/dc/textures/<game-id>/' folder."
@@ -1114,139 +1114,139 @@ msgstr "Permet configurar la visibilitat, mida i posició de les pantalles LCD e
 
 msgctxt "#30313"
 msgid "Japan"
-msgstr ""
+msgstr "Japó"
 
 msgctxt "#30314"
 msgid "USA"
-msgstr ""
+msgstr "EUA"
 
 msgctxt "#30315"
 msgid "Europe"
-msgstr ""
+msgstr "Europa"
 
 msgctxt "#30316"
 msgid "Japanese"
-msgstr ""
+msgstr "Japonès"
 
 msgctxt "#30317"
 msgid "English"
-msgstr ""
+msgstr "Anglès"
 
 msgctxt "#30318"
 msgid "German"
-msgstr ""
+msgstr "Alemany"
 
 msgctxt "#30319"
 msgid "French"
-msgstr ""
+msgstr "Francès"
 
 msgctxt "#30320"
 msgid "Spanish"
-msgstr ""
+msgstr "Castellà"
 
 msgctxt "#30321"
 msgid "Italian"
-msgstr ""
+msgstr "Italià"
 
 msgctxt "#30322"
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgctxt "#30323"
 msgid "2"
-msgstr ""
+msgstr "2"
 
 msgctxt "#30324"
 msgid "3"
-msgstr ""
+msgstr "3"
 
 msgctxt "#30325"
 msgid "4"
-msgstr ""
+msgstr "4"
 
 msgctxt "#30326"
 msgid "5"
-msgstr ""
+msgstr "5"
 
 msgctxt "#30327"
 msgid "6"
-msgstr ""
+msgstr "6"
 
 msgctxt "#30328"
 msgid "7"
-msgstr ""
+msgstr "7"
 
 msgctxt "#30329"
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgctxt "#30330"
 msgid "9"
-msgstr ""
+msgstr "9"
 
 msgctxt "#30331"
 msgid "10"
-msgstr ""
+msgstr "10"
 
 msgctxt "#30332"
 msgid "11"
-msgstr ""
+msgstr "11"
 
 msgctxt "#30333"
 msgid "12"
-msgstr ""
+msgstr "12"
 
 msgctxt "#30334"
 msgid "13"
-msgstr ""
+msgstr "13"
 
 msgctxt "#30335"
 msgid "14"
-msgstr ""
+msgstr "14"
 
 msgctxt "#30336"
 msgid "15"
-msgstr ""
+msgstr "15"
 
 msgctxt "#30337"
 msgid "16"
-msgstr ""
+msgstr "16"
 
 msgctxt "#30338"
 msgid "17"
-msgstr ""
+msgstr "17"
 
 msgctxt "#30339"
 msgid "18"
-msgstr ""
+msgstr "18"
 
 msgctxt "#30340"
 msgid "19"
-msgstr ""
+msgstr "19"
 
 msgctxt "#30341"
 msgid "20"
-msgstr ""
+msgstr "20"
 
 msgctxt "#30342"
 msgid "NTSC"
-msgstr ""
+msgstr "NTSC"
 
 msgctxt "#30343"
 msgid "VMU"
-msgstr ""
+msgstr "VMU"
 
 msgctxt "#30344"
 msgid "DreamPotato"
-msgstr ""
+msgstr "DreamPotato"
 
 msgctxt "#30345"
 msgid "VMU A1"
-msgstr ""
+msgstr "VMU A1"
 
 msgctxt "#30346"
 msgid "All VMUs"
-msgstr ""
+msgstr "Totes les VMU"
 
 msgctxt "#30347"
 msgid "Discard Video and Animated Textures"

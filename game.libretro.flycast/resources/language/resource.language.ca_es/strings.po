@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.flycast\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-24 22:21i\n"
-"PO-Revision-Date: 2026-12-23 10:49+0000\n"
+"PO-Revision-Date: 2027-01-01 03:00+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-flycast/ca_es/>\n"
 "Language: ca_es\n"
@@ -51,7 +51,7 @@ msgstr "Modificador de volum"
 
 msgctxt "#30013"
 msgid "Widescreen Cheats (Restart Required)"
-msgstr "Correccions per pantalles panoràmiques (Es requereix reinici)"
+msgstr "Trucs per a pantalles panoràmiques (Es requereix reinici)"
 
 msgctxt "#30014"
 msgid "Cable Type"
@@ -71,7 +71,7 @@ msgstr "Llengua"
 
 msgctxt "#30021"
 msgid "Analog Stick Deadzone"
-msgstr "Zona morta palanca analògica"
+msgstr "Zona morta de la palanca analògica"
 
 msgctxt "#30022"
 msgid "Trigger Deadzone"
@@ -287,11 +287,11 @@ msgstr "Vertical"
 
 msgctxt "#30094"
 msgid "A Dreamcast GPU feature that is typically used by games to draw object shadows. This should normally be enabled - the performance impact is usually minimal to negligible."
-msgstr "Una característica de la targeta gràfica de Dreamcast que solen fer servir alguns jocs per dibuixar les ombres dels objectes. Aquesta opció cal activar-se en general, no afecta el rendiment."
+msgstr "Una característica de la targeta gràfica de Dreamcast que solen fer servir alguns jocs per dibuixar les ombres dels objectes. En general cal tenir aquesta opció activada: l'impacte en el rendiment sol ser mínim o inapreciable."
 
 msgctxt "#30095"
 msgid "The output signal type. 'TV (Composite)' is the most widely supported."
-msgstr "Tipus del senyal de sortida. 'TV (Composició)' és el tipus de senyal més suportat."
+msgstr "Tipus del senyal de sortida. 'TV (Composite)' és el tipus de senyal més compatible."
 
 msgctxt "#30096"
 msgid "PAL-M (Brazil)"
@@ -303,7 +303,7 @@ msgstr "PAL-N (Argentina, Paraguai, Uruguai)"
 
 msgctxt "#30098"
 msgid "PAL (World)"
-msgstr "Pal (Mundial)"
+msgstr "PAL (Mundial)"
 
 msgctxt "#30101"
 msgid "Normal"
@@ -311,7 +311,7 @@ msgstr "Normal"
 
 msgctxt "#30103"
 msgid "Post-process the rendered image to simulate effects specific to the PowerVR2 GPU and analog video signals."
-msgstr "Postprocessa la imatge renderitzada per emular els efectes dedicats de la GPU PowerVR2 i els senyals de vídeo analògic."
+msgstr "Postprocessa la imatge renderitzada per emular els efectes específics de la GPU PowerVR2 i els senyals de vídeo analògic."
 
 msgctxt "#30104"
 msgid "Enhance hand-drawn 2D pixel art graphics. Should only be used with 2D pixelated games."
@@ -359,7 +359,7 @@ msgstr "Blau cian"
 
 msgctxt "#30123"
 msgid "Light Green"
-msgstr "Verd lluminós"
+msgstr "Verd clar"
 
 msgctxt "#30124"
 msgid "Cyan Green"
@@ -379,7 +379,7 @@ msgstr "Lila"
 
 msgctxt "#30128"
 msgid "Light Purple"
-msgstr "Lila clar"
+msgstr "Violeta clar"
 
 msgctxt "#30129"
 msgid "Yellow"
@@ -447,7 +447,7 @@ msgstr "Correccions de l'emulació"
 
 msgctxt "#30146"
 msgid "Activates cheats that allow certain games to display in widescreen format."
-msgstr "Activa els trucs que permet a certs jocs mostrar-se correctament en pantalles panoràmiques."
+msgstr "Activa els trucs que permeten a certs jocs mostrar-se correctament en pantalles panoràmiques."
 
 msgctxt "#30147"
 msgid "System"
@@ -459,7 +459,7 @@ msgstr "Canvia la configuració de regió, idioma, BIOS i del maquinari base."
 
 msgctxt "#30149"
 msgid "Changes the language used by the BIOS and by any games that contain multiple languages."
-msgstr "Canvia la llengua que farà servir la BIOS i els jocs que contenen diferents idiomes."
+msgstr "Canvia la llengua que faran servir la BIOS i els jocs que contenen diferents idiomes."
 
 msgctxt "#30150"
 msgid "HLE BIOS (Restart Required)"
@@ -487,7 +487,7 @@ msgstr "Límit de monedes"
 
 msgctxt "#30156"
 msgid "Disable coin insertion after defined limit."
-msgstr "Desactiva l'inserció de monedes després del límit definit."
+msgstr "Desactiva la inserció de monedes després del límit definit."
 
 msgctxt "#30157"
 msgid "disabled"
@@ -499,11 +499,11 @@ msgstr "Emulació de l'adaptador Broadband"
 
 msgctxt "#30159"
 msgid "Emulate the Ethernet broadband adapter instead of the modem. (Restart Required)"
-msgstr "Emula l'adaptador de banda ampla per cable Ethernet en compte del mòdem (es requereix reinici)"
+msgstr "Emula l'adaptador de banda ampla per cable Ethernet en comptes del mòdem (es requereix reinici)"
 
 msgctxt "#30160"
 msgid "Enable UPnP"
-msgstr "Habilitat UPnP"
+msgstr "Habilita UPnP"
 
 msgctxt "#30161"
 msgid "Use UPnP to automatically configure your Internet router for online games."
@@ -519,7 +519,7 @@ msgstr "Fes servir el servei en el núvol de DCNet per l'accés a internet de la
 
 msgctxt "#30164"
 msgid "Configure resolution, order-independent transparency and visual effect settings."
-msgstr "Configura resolució, les transparències independents de l'ordre i els efectes visuals."
+msgstr "Configura la resolució, les transparències independents de l'ordre i els efectes visuals."
 
 msgctxt "#30165"
 msgid "Internal Resolution"
@@ -531,7 +531,7 @@ msgstr "320 × 240 (50 %)"
 
 msgctxt "#30167"
 msgid "640x480 (Native)"
-msgstr "640x480b (Natiu)"
+msgstr "640x480 (Natiu)"
 
 msgctxt "#30168"
 msgid "800x600 (x1.25)"
@@ -651,7 +651,7 @@ msgstr "Les escenes més complexes poden necessitar un valor més alt."
 
 msgctxt "#30197"
 msgid "Full framebuffer emulation"
-msgstr "Emulació completa de la memòria intermèdia"
+msgstr "Emulació completa de la memòria intermèdia de fotogrames"
 
 msgctxt "#30198"
 msgid "Enable full framebuffer emulation in VRAM. This is useful for games that directly read or write the framebuffer in VRAM. When enabled, Internal Resolution is forced to 640x480 and performance may be severely impacted."
@@ -659,7 +659,7 @@ msgstr "Activa l'emulació completa de la memòria intermèdia de fotogrames a l
 
 msgctxt "#30199"
 msgid "Copy rendered textures back from the GPU to VRAM. This option is normally enabled for games that require it. When enabled, texture rendering upscaling is disabled and performance may be impacted."
-msgstr "Copia les textures renderitzades a la targeta gràfica a la memòria VRAM. Aquesta opció cal deixar-la activada per aquells jocs que ho necessitin. En activar aquesta opció, es desactiva l'escalat de textures i el rendiment es pot veure afectat."
+msgstr "Copia les textures renderitzades de la targeta gràfica a la memòria VRAM. Aquesta opció cal deixar-la activada per aquells jocs que ho necessitin. En activar aquesta opció, es desactiva l'escalat de textures i el rendiment es pot veure afectat."
 
 msgctxt "#30200"
 msgid "When enabled textures will use smaller version of themselves when they appear farther away, it can increase performances and reduce shimmering."
@@ -675,7 +675,7 @@ msgstr "Filtratge de textures"
 
 msgctxt "#30203"
 msgid "The texture filtering mode to use. This can be used to force a certain texture filtering mode on all textures to get a crisper (or smoother) appearance than Default. Values other than Default may cause various rendering issues. Changes to this setting only apply after restarting."
-msgstr "Indica el mode de filtratge de textures que es farà servir. Es pot forçar un mode de filtratge concret en totes les textures amb l'objectiu d'aconseguir un aspecte per definit. Qualsevol valor que no sigui el valor per defecte pot provocar errors de renderitzat. Cal reiniciar per aplicar els canvis."
+msgstr "Indica el mode de filtratge de textures que es farà servir. Es pot forçar un mode de filtratge concret en totes les textures amb l'objectiu d'aconseguir un aspecte més definit (o més suau). Qualsevol valor que no sigui el valor per defecte pot provocar errors de renderitzat. Cal reiniciar per aplicar els canvis."
 
 msgctxt "#30204"
 msgid "Default"
@@ -691,7 +691,7 @@ msgstr "Forçar lineal"
 
 msgctxt "#30207"
 msgid "Useful to avoid flashing screens or glitchy videos. Not recommended on slow platforms."
-msgstr "Útil per evitar parpelleig constant errors gràfics en els vídeos. No es recomana activar-ho en plataformes amb pocs recursos."
+msgstr "Útil per evitar parpelleig constant o errors gràfics en els vídeos. No es recomana activar-ho en plataformes amb pocs recursos."
 
 msgctxt "#30208"
 msgid "Detect Frame Rate Changes"
@@ -699,7 +699,7 @@ msgstr "Detecta els canvis en la taxa de fotogrames"
 
 msgctxt "#30209"
 msgid "Notify frontend when internal frame rate changes (e.g. from 60 fps to 30 fps). Improves frame pacing in games that run at a locked 30 fps or 20 fps, but should be disabled for games with unlocked (unstable) frame rates (e.g. Ecco the Dolphin, Unreal Tournament). Note: Unavailable when 'Auto Skip Frame' is enabled."
-msgstr "Informa al front-end si canvia la freqüència d'actualització interna. Millora la cadència de fotogrames en aquells jocs que s'executin a 30 o 20 fotogrames per segon fixes, però aquesta opció cal desactivar-se en aquells jocs que tinguin freqüències de fotogrames desbloquejades. NOTA: Aquesta opció no està disponible si s'activa Omissió automàtica de fotogrames."
+msgstr "Informa el front-end si canvia la freqüència d'actualització interna. Millora la cadència de fotogrames en aquells jocs que s'executin a 30 o 20 fotogrames per segon fixes, però cal desactivar aquesta opció en aquells jocs que tinguin freqüències de fotogrames desbloquejades. NOTA: Aquesta opció no està disponible si s'activa Omissió automàtica de fotogrames."
 
 msgctxt "#30210"
 msgid "2x"
@@ -723,7 +723,7 @@ msgstr "Interpolació nativa de profunditat"
 
 msgctxt "#30215"
 msgid "Helps with texture corruption and depth issues on AMD GPUs. Can also help Intel GPUs in some cases."
-msgstr "Esmorteeix la corrupció de textures i els problemes gràfics de profunditat en fer servir una GPU de AMB. En alguns casos també pot ajudar en una GPU de Intel."
+msgstr "Esmorteeix la corrupció de textures i els problemes gràfics de profunditat en fer servir una GPU d'AMD. En alguns casos també pot ajudar en una GPU d'Intel."
 
 msgctxt "#30216"
 msgid "Fix Upscale Bleeding Edge"
@@ -731,7 +731,7 @@ msgstr "Corregeix els defectes de les vores en escalar"
 
 msgctxt "#30217"
 msgid "Helps with texture bleeding case when upscaling. Disabling it can help if pixels are warping when upscaling in 2D games (MVC2, CVS, KOF, etc.)"
-msgstr "Dona suport si les textures mostren vores sagnants en escalar-les. Desactivar aquesta opció pot ser útil si hi ha distorsió de píxels en escalar jocs 2D (MVC2, CVS, KOF, etç...)"
+msgstr "Ajuda quan les textures mostren vores sagnants en escalar-les. Desactivar aquesta opció pot ser útil si hi ha distorsió de píxels en escalar jocs 2D (MVC2, CVS, KOF, etc.)"
 
 msgctxt "#30218"
 msgid "Performance"
@@ -767,7 +767,7 @@ msgstr "Correcció de pantalles panoràmiques"
 
 msgctxt "#30226"
 msgid "Draw geometry outside of the normal 4:3 aspect ratio. May produce graphical glitches in the revealed areas."
-msgstr "Dibuixa geometries més enllà de la relació d'aspecte 4:3. Pot produir errors gràfics en les zones visibles."
+msgstr "Dibuixa geometries més enllà de la relació d'aspecte 4:3. Pot produir errors gràfics en les zones que queden al descobert."
 
 msgctxt "#30227"
 msgid "Dreamcast 32MB RAM Mod"
@@ -955,11 +955,11 @@ msgstr "Carrega textures personalitzades que es trobin a la carpeta 'system/dc/t
 
 msgctxt "#30273"
 msgid "Preload Custom Textures"
-msgstr "Carregar textures personalitzades"
+msgstr "Precarregar textures personalitzades"
 
 msgctxt "#30274"
 msgid "Preload custom textures at game start. May improve performance but increases memory usage."
-msgstr "Carrega les textures personalitzades a l'inici. Pot millorar el rendiment però augment l'ús de memòria."
+msgstr "Carrega les textures personalitzades a l'inici. Pot millorar el rendiment però augmenta l'ús de memòria."
 
 msgctxt "#30275"
 msgid "Every time a new texture is used by the game, it will be saved as a .png file in the 'system/dc/texdump/<game-id>/' folder."
@@ -967,11 +967,11 @@ msgstr "Cada vegada que un joc faci servir una nova textura, aquesta es desarà 
 
 msgctxt "#30276"
 msgid "Dump Replaced Textures"
-msgstr "Substitueix les textures"
+msgstr "Aboca les textures substituïdes"
 
 msgctxt "#30277"
 msgid "Always dump textures that are already replaced by custom textures."
-msgstr "Sempre aboca les textures que son reemplaçades per les textures personalitzades."
+msgstr "Sempre aboca les textures que són reemplaçades per les textures personalitzades."
 
 msgctxt "#30278"
 msgid "Configure gamepad and light gun settings."
@@ -979,7 +979,7 @@ msgstr "Canvia la configuració dels controladors i les pistoles de llum."
 
 msgctxt "#30279"
 msgid "Select how far you have to push the analog stick before it starts being processed."
-msgstr "Selecciona la distància a la qual es reconeix la pulsació del gatell."
+msgstr "Selecciona fins on cal moure la palanca analògica perquè es comenci a processar."
 
 msgctxt "#30280"
 msgid "Select how much you have to press the trigger before it starts being processed."
@@ -995,7 +995,7 @@ msgstr "Transmet les sortides digitals"
 
 msgctxt "#30283"
 msgid "Broadcast digital outputs and force-feedback state on TCP port 8000. Compatible with the \"-output network\" MAME option."
-msgstr "Transmet els senyals digitals i l'estat de vibració del port TCP 8000. És compatible amb l'opció de MAME '-output network'."
+msgstr "Transmet els senyals digitals i l'estat de vibració al port TCP 8000. És compatible amb l'opció de MAME '-output network'."
 
 msgctxt "#30284"
 msgid "Enable configuration of light gun crosshair display options. NOTE: Quick Menu may need to be toggled for this setting to take effect."
@@ -1011,11 +1011,11 @@ msgstr "Ports d'expansió dels controladors"
 
 msgctxt "#30287"
 msgid "Select the device (VMU, rumble device) plugged in each controller expansion slot."
-msgstr "Selecciona el dispositiu (VMU, dispositiu vibració) connectat a cada port d'expansió."
+msgstr "Selecciona el dispositiu (VMU, dispositiu de vibració) connectat a cada port d'expansió."
 
 msgctxt "#30288"
 msgid "Device in Expansion Slot A1"
-msgstr "Dispositu en el port d'expansió A1"
+msgstr "Dispositiu en el port d'expansió A1"
 
 msgctxt "#30289"
 msgid "Select the device plugged in the expansion slot A1 (port A slot 1)."
@@ -1043,7 +1043,7 @@ msgstr "Selecciona el dispositiu connectat a la ranura d'expansió B1 (port B ra
 
 msgctxt "#30295"
 msgid "Device in Expansion Slot B2"
-msgstr "Dispostiu en el port d'expanció B2"
+msgstr "Dispositiu en el port d'expansió B2"
 
 msgctxt "#30296"
 msgid "Select the device plugged in the expansion slot B2 (port B slot 2)."
@@ -1075,7 +1075,7 @@ msgstr "Selecciona el dispositiu connectat a la ranura d'expansió D1 (port D ra
 
 msgctxt "#30303"
 msgid "Device in Expansion Slot D2"
-msgstr "Dispositiu en el port d'expanció D2"
+msgstr "Dispositiu en el port d'expansió D2"
 
 msgctxt "#30304"
 msgid "Select the device plugged in the expansion slot D2 (port D slot 2)."
@@ -1087,14 +1087,17 @@ msgstr "Unitat de la memòria visual"
 
 msgctxt "#30306"
 msgid "Configure per-game VMU save files and on-screen VMU visibility settings."
-msgstr "Configura fitxers per desar partides diferents per cada joc i la visibilitat en pantalla per cada joc."
+msgstr "Configura els fitxers de desat de la VMU per a cada joc i la visibilitat de la VMU a la pantalla."
 
 msgctxt "#30307"
 msgid ""
 "When disabled, all games share up to 8 VMU save files (A1/A2/B1/B2/C1/C2/D1/D2) located in RetroArch's system folder.\n"
 "The 'VMU A1' setting creates a unique VMU 'A1' file in RetroArch's save folder for each game that is launched.\n"
 "The 'All VMUs' setting creates up to 8 unique VMU files (A1/A2/B1/B2/C1/C2/D1/D2) for each game that is launched."
-msgstr "En desactivar aquesta opció, tots els jocs compartiran els 8 fitxers de desats de VMU (A1/A2/B1/B2/C1/C2/D1/D2) que es troben a la carpeta del sistema de RetroArch. L'opció \"VMU A1\" crearà un únic fitxer de la VMU A1 a la carpeta de desats de RetroArch per cada joc que s'executi. L'opció \"Totes les VMU\" crearà 8 fitxers VMU únics per cada joc que s'executi."
+msgstr ""
+"En desactivar aquesta opció, tots els jocs compartiran fins a 8 fitxers de desats de VMU (A1/A2/B1/B2/C1/C2/D1/D2) que es troben a la carpeta del sistema de RetroArch.\n"
+"L'opció \"VMU A1\" crearà un únic fitxer de la VMU A1 a la carpeta de desats de RetroArch per cada joc que s'executi.\n"
+"L'opció \"Totes les VMU\" crearà fins a 8 fitxers VMU únics per cada joc que s'executi."
 
 msgctxt "#30309"
 msgid "When enabled, VMU beeps are played."
@@ -1110,7 +1113,7 @@ msgstr "Activa l'emmagatzematge de dades VMU a l'emulador DreamPotato. Quan esti
 
 msgctxt "#30312"
 msgid "Enable configuration of emulated VMU LCD screen visibility, size, position and color. NOTE: Quick Menu may need to be toggled for this setting to take effect."
-msgstr "Permet configurar la visibilitat, mida i posició de les pantalles LCD emulades. NOTA: cal sortir i tornar a entrar al menú ràpid perquè el canvi funcioni."
+msgstr "Permet configurar la visibilitat, mida, posició i color de les pantalles LCD emulades. NOTA: cal sortir i tornar a entrar al menú ràpid perquè el canvi funcioni."
 
 msgctxt "#30313"
 msgid "Japan"
